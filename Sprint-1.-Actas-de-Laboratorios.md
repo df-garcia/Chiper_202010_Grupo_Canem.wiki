@@ -5,11 +5,11 @@
 
 ![](https://user-images.githubusercontent.com/45070934/74115210-016a6800-4b7c-11ea-82c1-bd82ff932a81.PNG)
 
-.
+<br>
 
-.
+<br>
 
-.
+<br>
 
 # Acta 31/01/20
 * **Asistentes:** Santiago Bolaños, Daniel García, Mario Hurtado, Nicolás Potes.
