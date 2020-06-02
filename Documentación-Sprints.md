@@ -60,23 +60,23 @@ Este es el contrato que todos los miembros del equipo firman para garantizar que
 
 ### Reglas de funcionamiento:
 
-• R1 –Asistir a las reuniones grupales cuando se organicen.<br>
+• R1 – Asistir a las reuniones grupales cuando se organicen.<br>
 
-• R2 –Respetar a los demás integrantes.<br>
+• R2 – Respetar a los demás integrantes.<br>
 
-• R3 –Respetar los deadlines propuestos.<br>
+• R3 – Respetar los deadlines propuestos.<br>
 
-• R4 –Usar los medios de comunicación de manera constante.<br>
+• R4 – Usar los medios de comunicación de manera constante.<br>
 
-•R5 –Asistir a todas las clases.<br>
+• R5 – Asistir a todas las clases.<br>
 
-•R6 –Preparar las clases de manera anticipada.<br>
+• R6 – Preparar las clases de manera anticipada.<br>
 
-•R7 –Esforzarse por ser el mejor grupo de la sección.<br>
+• R7 – Esforzarse por ser el mejor grupo de la sección.<br>
 
-•R8 –Distribuir las tareas equitativamente.<br>
+• R8 – Distribuir las tareas equitativamente.<br>
 
-•R9 –Elegir un rol y trabajar con él.
+• R9 – Elegir un rol y trabajar con él.
 
 
 
@@ -85,17 +85,17 @@ Este es el contrato que todos los miembros del equipo firman para garantizar que
 
 ### Reglas de funcionamiento:
 
-•R1 –Planear actividades de reunión semanales.
+• R1 – Planear actividades de reunión semanales.
 
-•R2 –Asistir a todas las sesiones de clase magistral de curso.
+• R2 – Asistir a todas las sesiones de clase magistral de curso.
 
-•R3 –Cumplir con las actividades individuales a tiempo.
+• R3 – Cumplir con las actividades individuales a tiempo.
 
-•R4 –Reportar al grupo acciones de desarrollo por medio de los canales establecidos.
+• R4 – Reportar al grupo acciones de desarrollo por medio de los canales establecidos.
 
-•R5 –Dividir la carga de trabajo de forma equitativa.
+• R5 – Dividir la carga de trabajo de forma equitativa.
 
-•R6 –Respetar las fechas de inicio y finalización de las actividades planeadas.
+• R6 – Respetar las fechas de inicio y finalización de las actividades planeadas.
 
 
 # Sprint 3
@@ -103,16 +103,16 @@ Este es el contrato que todos los miembros del equipo firman para garantizar que
 
 ### Reglas de funcionamiento:
 
-•R1 –Manejar una comunicación constante entre los integrantes del equipo.
+• R1 – Manejar una comunicación constante entre los integrantes del equipo.
 
-•R2 –Asistir a todas las sesiones de clase magistral de curso.
+• R2 – Asistir a todas las sesiones de clase magistral de curso.
 
-•R3 –Consultar e informarse de tecnologías que favorezcan al desarrollo del sprint.
+• R3 – Consultar e informarse de tecnologías que favorezcan al desarrollo del sprint.
 
-•R4 –Asistir y contribuir en las reuniones grupales planteadas.
+• R4 – Asistir y contribuir en las reuniones grupales planteadas.
 
-•R5 –Completar las tareas asignadas con un tiempo significativo para realizar una revisión previa al sprint.
+• R5 – Completar las tareas asignadas con un tiempo significativo para realizar una revisión previa al sprint.
 
-•R6 –Trabajar por tener la mejor arquitectura definida dentro del curso.
+• R6 – Trabajar por tener la mejor arquitectura definida dentro del curso.
 
-•R7 –Tener en cuenta las reglas de funcionamiento de los anteriores sprints.
+• R7 – Tener en cuenta las reglas de funcionamiento de los anteriores sprints.
