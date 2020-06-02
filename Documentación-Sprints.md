@@ -60,13 +60,13 @@ Este es el contrato que todos los miembros del equipo firman para garantizar que
 
 ### Reglas de funcionamiento:
 
-•R1 –Asistir a las reuniones grupales cuando se organicen.<br>
+• R1 –Asistir a las reuniones grupales cuando se organicen.<br>
 
-•R2 –Respetar a los demás integrantes.<br>
+• R2 –Respetar a los demás integrantes.<br>
 
-•R3 –Respetar los deadlines propuestos.<br>
+• R3 –Respetar los deadlines propuestos.<br>
 
-•R4 –Usar los medios de comunicación de manera constante.<br>
+• R4 –Usar los medios de comunicación de manera constante.<br>
 
 •R5 –Asistir a todas las clases.<br>
 
