@@ -5,21 +5,21 @@
 
 ## Tareas y responsabilidades:
 
--Actualizar los diagramas para reflejar las decisiones de seguridad y disponibilidad tomadas (en Lucidchart). Adicional, modificar los diagramas para satisfacer lo planteado con los ASRs:heavy_check_mark:
+- Actualizar los diagramas para reflejar las decisiones de seguridad y disponibilidad tomadas (en Lucidchart). Adicional, modificar los diagramas para satisfacer lo planteado con los ASRs:heavy_check_mark:
 
--Verificar que los ASRs cumplan con los atributos de confidencialidad, integridad y disponibilidad:heavy_check_mark:
+- Verificar que los ASRs cumplan con los atributos de confidencialidad, integridad y disponibilidad:heavy_check_mark:
 
--Implementar los ASRs en el proyecto, verificar que se disponen de al menos 3 tácticas y que cada una apunte hacia un ASR:heavy_check_mark: 
+- Implementar los ASRs en el proyecto, verificar que se disponen de al menos 3 tácticas y que cada una apunte hacia un ASR:heavy_check_mark: 
 
--Documentar y revisar los escenarios de prueba de cada ASR:heavy_check_mark:
+- Documentar y revisar los escenarios de prueba de cada ASR:heavy_check_mark:
 
--Reportar y analizar los resultados de las pruebas de los escenarios:heavy_check_mark:
+- Reportar y analizar los resultados de las pruebas de los escenarios:heavy_check_mark:
 
--Recibir comentarios por partes de los instructores:heavy_check_mark:
+- Recibir comentarios por partes de los instructores:heavy_check_mark:
 
--Argumentar la selección de tecnologías y frameworks que se usaron en el experimento: implementación de modelos y pruebas:heavy_check_mark:
+- Argumentar la selección de tecnologías y frameworks que se usaron en el experimento: implementación de modelos y pruebas:heavy_check_mark:
 
--Actualizar constantemente la wiki:heavy_check_mark:
+- Actualizar constantemente la wiki:heavy_check_mark:
 
 ## ASRs:
 
