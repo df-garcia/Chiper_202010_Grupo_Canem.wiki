@@ -1,4 +1,4 @@
-# Welcome to the ISIS2503-202010-S1-Canem wiki!
+# Wiki del Proyecto de Arquitectura y Diseño de Software!
 
 ### Integrantes:
 1. Santiago Bolaños Vega
