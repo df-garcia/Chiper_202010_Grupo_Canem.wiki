@@ -58,11 +58,9 @@ La táctica corresponde al atributo de calidad de **asegurar la correctitud y co
 ### Fallar con gracia (ASR 3):
 La táctica corresponde al atributo de calidad de **asegurar que siempre se le pueda dar una respuesta al usuario (disponibilidad)**, incluso si el sistema se encuentra en estado degradado. Para garantizarlo, es necesario crear una página de error en la que se le notifique al usuario que el sistema está fallando, esto con miras a reducir la indisposición que la falla genere sobre el usuario.
 
-.
+<br>
 
-.
-
-.
+<br>
 
 # Acta 8/04/20: Retrospectiva y lanzamiento del nuevo Sprint
 
