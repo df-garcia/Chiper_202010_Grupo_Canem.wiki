@@ -116,3 +116,22 @@ Este es el contrato que todos los miembros del equipo firman para garantizar que
 • R6 – Trabajar por tener la mejor arquitectura definida dentro del curso.
 
 • R7 – Tener en cuenta las reglas de funcionamiento de los anteriores sprints.
+
+# Sprint 3
+**Lider:** Mario Hurtado 
+
+### Reglas de funcionamiento:
+
+• R1 – Planear actividades de reunión semanales.
+
+• R2 – Asistir a todas las sesiones de clase magistral de curso.
+
+• R3 – Cumplir con las actividades individuales a tiempo.
+
+• R4 – Usar los medios de comunicación de manera constante.<br>
+
+• R5 – Asistir a todas las clases.<br>
+
+• R6 – Preparar las clases de manera anticipada.<br>
+
+• R7 – Esforzarse por ser el mejor grupo de la sección.<br>
