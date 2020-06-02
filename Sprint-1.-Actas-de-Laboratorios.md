@@ -9,8 +9,6 @@
 
 <br>
 
-<br>
-
 # Acta 31/01/20
 * **Asistentes:** Santiago Bolaños, Daniel García, Mario Hurtado, Nicolás Potes.
 * **Reporta:** Santiago Bolaños.
@@ -34,12 +32,9 @@ En el último recorte se ven los registros de las alarmas creadas. Por defecto s
 
 ![](https://user-images.githubusercontent.com/45070934/74115576-d123c900-4b7d-11ea-85d9-c49377469b68.png)
 
-.
+<br>
 
-.
-
-.
-
+<br>
 
 # Acta 07/02/20
 * **Asistentes:** Santiago Bolaños, Daniel García, Mario Hurtado, Nicolás Potes.
@@ -110,11 +105,9 @@ En el último recorte se ven los registros de las alarmas creadas. Por defecto s
 
 ![](https://user-images.githubusercontent.com/45070934/74115967-7a1ef380-4b7f-11ea-950f-117d0f287c0d.png)
 
-.
+<br>
 
-.
-
-.
+<br>
 
 # Acta 09/02/20: Planeación y avance Sprint 1
 
@@ -141,11 +134,9 @@ En el último recorte se ven los registros de las alarmas creadas. Por defecto s
 
 1. Dejar IceScrum listo para la entrega (Santiago Bolaños)
 
-.
+<br>
 
-.
-
-.
+<br>
 
 
 # Acta 14/02/20
